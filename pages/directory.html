@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Directory | CampusConnect</title>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../app.css">
+    <link rel="stylesheet" href="../directory.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+        <div class="topbar-left">
+            <button id="menuBtn" class="menu-btn"
+                aria-label="Open menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <img src="../assets/nbsc-logo.png"
+                alt="NBSC Logo" class="logo">
+
+            <div class="brand">
+                <strong>CampusConnect</strong>
+                <small>NBSC Student Portal</small>
+            </div>
+        </div>
+
+        <div class="topbar-right">
+            <span class="view-tag">Student Portal</span>
+        </div>
+    </header>
+
+    <!-- SIDE MENU -->
+    <nav id="sideMenu" class="side-menu">
+        <ul>
+            <li><a href="../index.html">Dashboard</a></li>
+            <li><a href="../app.html">Homepage</a></li>
+            <li><a href="announcements.html">Announcements</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="directory.html" aria-current="page">Directory</a></li>
+            <li><a href="services.html">Services</a></li>
+        </ul>
+    </nav>
+
+    <div id="menuOverlay" class="menu-overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="directory-container">
+
+        <!-- PAGE HEADER -->
+        <section class="directory-header">
+            <span class="section-label">CAMPUS INFORMATION</span>
+            <h1>Office Directory</h1>
+            <p>
+                Find the right office and get the contact information
+                you need without visiting in person.
+            </p>
+        </section>
+
+        <!-- SEARCH SECTION -->
+        <section class="directory-search-section">
+
+            <div class="directory-search-heading">
+                <h2>Find an Office</h2>
+                <p>Search by office name to find contact details.</p>
+            </div>
+
+          
+<div class="directory-search-box">
+    <span class="search-icon">⌕</span>
+
+    <input
+        type="text"
+        id="officeSearch"
+        placeholder="Search office name..."
+        autocomplete="off"
+    >
+
+    <button type="button" id="searchButton">
+        Search
+    </button>
+
+    <button type="button" id="clearSearch">
+        Clear
+    </button>
+</div>
+
+
+        </section>
+
+       
+<!-- OFFICE RESULTS -->
+<section class="directory-results-section">
+
+    <div class="directory-results-heading">
+        <div>
+            <span class="section-label">NBSC OFFICES</span>
+            <h2>Explore College Offices</h2>
+            <p>Browse offices by category or search by name.</p>
+        </div>
+
+        <span id="officeCount">0 Offices</span>
+    </div>
+
+    <!-- CATEGORY FILTERS -->
+    <div class="office-filter-container">
+
+        <button class="office-filter active" data-category="all">
+            All Offices
+        </button>
+
+        <button class="office-filter" data-category="academic">
+            Academic
+        </button>
+
+        <button class="office-filter" data-category="student">
+            Student Services
+        </button>
+
+        <button class="office-filter" data-category="administrative">
+            Administrative
+        </button>
+
+        <button class="office-filter" data-category="support">
+            Support Offices
+        </button>
+
+    </div>
+
+    <!-- OFFICE CARDS -->
+    <div id="officeResults" class="office-grid">
+        <!-- Office cards will appear here -->
+    </div>
+
+</section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            © 2026 Northern Bukidnon State College · CampusConnect
+        </p>
+    </footer>
+
+    <script src="../menu.js"></script>
+    <script src="../directory.js"></script>
+
+</body>
+</html>

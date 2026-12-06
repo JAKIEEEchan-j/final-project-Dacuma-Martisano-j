@@ -1,0 +1,443 @@
+
+/* DIRECTORY PAGE */
+
+.directory-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 35px 60px;
+}
+
+/* PAGE HEADER */
+
+.directory-header {
+    margin-bottom: 35px;
+}
+
+.directory-header .section-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #2586C5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.directory-header h1 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.directory-header p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* SEARCH SECTION */
+
+.directory-search-section {
+    padding: 25px;
+    margin-bottom: 35px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.directory-search-heading {
+    margin-bottom: 20px;
+}
+
+.directory-search-heading h2 {
+    margin-bottom: 7px;
+    color: var(--text);
+    font-size: 19px;
+}
+
+.directory-search-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.directory-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 14px;
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.search-icon {
+    color: var(--muted);
+    font-size: 23px;
+}
+
+.directory-search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.directory-search-box input::placeholder {
+    color: var(--muted);
+}
+
+.directory-search-box button {
+    padding: 9px 17px;
+    background: var(--accent);
+    border: none;
+    border-radius: 7px;
+    color: #173B5D;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.directory-search-box button:hover {
+    opacity: 0.85;
+}
+
+/* RESULTS SECTION */
+
+.directory-results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.directory-results-heading h2 {
+    color: var(--text);
+    font-size: 19px;
+}
+
+#officeCount {
+    padding: 6px 12px;
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* OFFICE GRID */
+
+.office-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.office-card {
+    padding: 22px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+.office-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.office-card h3 {
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 16px;
+}
+
+.office-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.office-detail .detail-icon {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background: var(--secondary);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.office-detail div {
+    min-width: 0;
+}
+
+.office-detail small {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.office-detail p {
+    overflow-wrap: anywhere;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* EMPTY RESULTS */
+
+.no-office-found {
+    grid-column: 1 / -1;
+    padding: 45px 20px;
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.no-office-found h3 {
+    margin-bottom: 8px;
+    color: var(--text);
+    font-size: 17px;
+}
+
+.no-office-found p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .directory-container {
+        padding: 30px 20px 45px;
+    }
+
+    .directory-header h1 {
+        font-size: 27px;
+    }
+
+    .office-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .directory-search-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .directory-container {
+        padding: 25px 15px 40px;
+    }
+
+    .directory-header h1 {
+        font-size: 24px;
+    }
+
+    .directory-search-box {
+        gap: 8px;
+        padding: 8px 10px;
+    }
+
+    .directory-search-box input {
+        font-size: 12px;
+    }
+
+    .directory-search-box button {
+        padding: 9px 12px;
+    }
+
+    .directory-results-heading h2 {
+        font-size: 16px;
+    }
+
+    .office-card {
+        padding: 18px;
+    }
+}
+
+
+/* OFFICE CATEGORY FILTERS */
+
+.office-filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.office-filter {
+    padding: 10px 17px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.office-filter:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+.office-filter.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #173B5D;
+}
+
+.directory-results-heading p {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .office-filter-container {
+        gap: 8px;
+    }
+
+    .office-filter {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+}
+
+/* OFFICE CARD HEADER */
+
+.office-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.office-title {
+    min-width: 0;
+}
+
+.office-title h3 {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.office-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    background: var(--secondary);
+    border-radius: 11px;
+    font-size: 21px;
+}
+
+.office-category {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.office-category.academic {
+    background: rgba(37, 134, 197, 0.15);
+    color: #55B5F0;
+}
+
+.office-category.student {
+    background: rgba(34, 197, 94, 0.13);
+    color: #4ADE80;
+}
+
+.office-category.administrative {
+    background: rgba(168, 85, 247, 0.13);
+    color: #C084FC;
+}
+
+.office-category.support {
+    background: rgba(245, 158, 11, 0.13);
+    color: #FBBF24;
+}
+
+/* OFFICE CARD IMPROVEMENTS */
+
+.office-grid {
+    width: 100%;
+    align-items: stretch;
+}
+
+.office-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 250px;
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.office-card-header {
+    width: 100%;
+    padding-bottom: 17px;
+    border-bottom: 1px solid var(--border);
+}
+
+.office-title h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.office-detail {
+    width: 100%;
+}
+
+.office-detail p {
+    word-break: break-word;
+}
+
+.office-card:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Search and Clear Text Buttons */
+.directory-search-box button {
+    background: transparent;
+    color: var(--accent);
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.directory-search-box button:hover {
+    color: #2586C5;
+    text-decoration: underline;
+}
