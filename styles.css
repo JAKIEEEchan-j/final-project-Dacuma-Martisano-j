@@ -24,7 +24,7 @@ body {
   min-height: 100vh;
   background:
     linear-gradient(rgba(11, 42, 111, 0.75), rgba(11, 42, 111, 0.85)),
-    url("../assets/campus-hero.png") center / cover no-repeat;
+    url("./assets/campus-hero.png") center / cover no-repeat;
 }
 
 /* ===== TOP BAR ===== */
