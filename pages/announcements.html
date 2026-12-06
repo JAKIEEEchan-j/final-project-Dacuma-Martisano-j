@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Announcements | CampusConnect</title>
+
+  <!-- Main and Announcements CSS -->
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../announcements.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+
+    <div class="topbar-left">
+
+      <!-- Burger Menu -->
+      <button
+        id="menuBtn"
+        class="menu-btn"
+        aria-label="Open menu"
+        aria-expanded="false">
+        ☰
+      </button>
+
+      <!-- NBSC Logo -->
+      <img
+        src="../assets/nbsc-logo.png"
+        alt="NBSC logo"
+        class="logo">
+
+      <div class="brand">
+        <strong>CampusConnect</strong>
+        <small>NBSC Student Portal</small>
+      </div>
+
+    </div>
+
+    <div class="topbar-right">
+      <span class="view-tag">Student view</span>
+      <a href="admin-login.html" class="admin-btn">
+        🔐 Admin Login
+      </a>
+    </div>
+
+  </header>
+
+  <!-- SIDE MENU -->
+  <nav id="sideMenu" class="side-menu" aria-label="Main navigation">
+
+    <ul>
+      <li><a href="../index.html">Dashboard</a></li>
+      <li><a href="../app.html">Homepage</a></li>
+      <li><a href="announcements.html" aria-current="page">Announcements</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="directory.html">Directory</a></li>
+      <li><a href="services.html">Services</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- MENU OVERLAY -->
+  <div id="menuOverlay" class="menu-overlay"></div>
+
+  <!-- MAIN CONTENT -->
+  <main class="announcements-container">
+
+    <!-- PAGE HEADER -->
+    <section class="announcements-header">
+
+      <h1>Announcements</h1>
+
+      <!-- SEARCH BAR -->
+      <div class="announcement-search">
+
+        <span aria-hidden="true">🔍</span>
+
+        <input
+          type="search"
+          id="announcementSearch"
+          placeholder="Search announcements..."
+          aria-label="Search announcements">
+
+      </div>
+
+    </section>
+
+    <!-- ANNOUNCEMENT CARDS -->
+    <section
+      id="announcementList"
+      class="announcement-grid"
+      aria-label="Latest announcements"
+      aria-live="polite">
+
+      <!-- Announcement cards will be displayed here -->
+
+    </section>
+
+<!-- ANNOUNCEMENT DETAILS MODAL -->
+<div id="announcementModal" class="announcement-modal">
+    <div class="announcement-modal-content">
+
+        <button id="closeAnnouncementModal" class="modal-close" aria-label="Close">
+            &times;
+        </button>
+
+        <span id="modalCategory" class="announcement-category"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <span id="modalDate" class="announcement-date"></span>
+
+        <p id="modalDescription"></p>
+
+        <button id="closeModalBtn" class="modal-close-btn">
+            Close
+        </button>
+
+    </div>
+</div>
+
+
+    <!-- EMPTY SEARCH MESSAGE -->
+    <p id="noAnnouncements" class="no-announcements" hidden>
+      No announcements found.
+    </p>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>
+      © 2026 Northern Bukidnon State College · CampusConnect
+    </p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="../menu.js"></script>
+  <script src="../announcements.js"></script>
+
+</body>
+</html>
