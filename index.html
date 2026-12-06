@@ -1,11 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App Name</title>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect | NBSC Student Portal</title>
+  <!-- Connects our CSS file -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+  <!-- TOP BAR -->
+<header class="topbar">
+  <!-- Left side: burger button, logo and site name -->
+  <div class="topbar-left">
+    <!-- Burger button: opens the side menu (we connect it in Step 3) -->
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <img src="assets/nbsc-logo.png" alt="NBSC logo" class="logo">
+    <div class="brand">
+      <strong>Northern Bukidnon State College</strong>
+      <small><em>Academic Excellence. Service. Innovation</em></small>
+    </div>
+  </div>
+
+  <!-- Right side: view label and admin login -->
+  <div class="topbar-right">
+    <span class="view-tag">Student view</span>
+    <a href="pages/admin-login.html" class="admin-btn">🔐Admin Login</a>
+  </div>
+</header>
+
+<!-- SIDE MENU: hidden until the burger button is clicked -->
+<nav id="sideMenu" class="side-menu" aria-label="Main navigation">
+  <ul>
+    <!-- aria-current="page" marks the page you are on -->
+    <li><a href="index.html" aria-current="page">Dashboard</a></li>
+    <li><a href="app.html">Homepage</a></li>
+    <li><a href="pages/announcements.html">Announcements</a></li>
+    <li><a href="pages/events.html">Events</a></li>
+    <li><a href="pages/directory.html">Directory</a></li>
+    <li><a href="pages/services.html">Services</a></li>  
+  </ul>
+</nav>
+
+<!-- DARK LAYER behind the menu: clicking it closes the menu -->
+<div id="menuOverlay" class="menu-overlay"></div>
+
+<!-- MAIN CONTENT: everything below the top bar -->
+<main class="dashboard">
+
+  <!-- WELCOME CARD (big blue box) -->
+  <section class="welcome-card">
+    <p class="welcome-label">WELCOME BACK</p>
+   
+    <!-- The span wraps ONLY the word we want to color; the comma stays outside -->
+<h1>Welcome to <span class="highlight">CampusConnect</span>, NBSC Community!</h1>
+    <p class="welcome-text">Stay updated with announcements, events, offices and services—all in one place.</p>
+    <!-- Two buttons that go to other pages -->
+    <div class="welcome-buttons">
+      <a href="app.html" class="btn btn-gold">View Latest Announcements</a>
+      <a href="app.html" class="btn btn-light">Upcoming Events</a>
+    </div>
+  </section>
+
+  <!-- STAT CARDS (the 4 small white boxes with numbers) -->
+<section class="stats" aria-label="Portal summary">
+  <!-- Each number has an id so JavaScript can change it later (Step 4) -->
+  <article class="stat-card">
+    <span class="stat-icon" aria-hidden="true">📢</span>
+    <strong class="stat-number" id="statAnnouncements">12</strong>
+    <span class="stat-label">Active announcements</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon" aria-hidden="true">📅</span>
+    <strong class="stat-number" id="statEvents">5</strong>
+    <span class="stat-label">Events this month</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon" aria-hidden="true">🏛️</span>
+    <strong class="stat-number" id="statOffices">18</strong>
+    <span class="stat-label">Offices listed</span>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon" aria-hidden="true">🤝</span>
+    <strong class="stat-number" id="statServices">6</strong>
+    <span class="stat-label">Student services</span>
+  </article>
+</section>
+
+<!-- BOTTOM ROW: Quick Access card + Next Event card -->
+<div class="bottom-row">
+
+  <!-- QUICK ACCESS: 3 shortcut links to other pages -->
+  <section class="panel quick-access">
+    <h2>Quick Access</h2>
+    <div class="quick-links">
+      <a href="pages/directory.html" class="quick-link">
+        <span aria-hidden="true">📇</span> Directory
+      </a>
+      <a href="pages/services.html" class="quick-link">
+        <span aria-hidden="true">🤝</span> Services
+      </a>
+      <a href="app.html" class="quick-link">
+        <span aria-hidden="true">🏠</span> Homepage
+      </a>
+    </div>
+  </section>
+
+  <!-- NEXT EVENT: JavaScript will fill this in later (Step 4) -->
+  <section class="panel next-event">
+    <h2>Next Event</h2>
+    <div class="event-item">
+      <!-- Date box: month on top, day number below -->
+      <div class="event-date">
+        <span id="eventMonth">NOV</span>
+        <strong id="eventDay">14</strong>
+      </div>
+      <div class="event-info">
+        <strong id="eventTitle">Foundation Day Celebration</strong>
+        <span id="eventPlace">📍 University Gym · 8:00 AM</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Northern Bukidnon State College · CampusConnect</p>
+</footer>
+
+  <!-- Connects our JavaScript file (keep it at the bottom) -->
+ <script src="menu.js"></script>
+<script src="demo-data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
