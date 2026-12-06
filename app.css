@@ -24,7 +24,7 @@
             rgba(11, 42, 111, 0.72),
             rgba(11, 42, 111, 0.25)
         ),
-        url("assets/campus-hero.png") center/cover no-repeat;
+        url("./assets/campus-hero.png") center/cover no-repeat;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.16);
 }
 
