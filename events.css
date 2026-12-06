@@ -1,0 +1,159 @@
+/* ===== EVENTS PAGE ===== */
+
+/* top row: title on the left, search box on the right */
+.page-header {
+  display: flex;
+  justify-content: space-between;  /* pushes the title and the search box apart */
+  align-items: center;
+  flex-wrap: wrap;                 /* on a small screen the search box drops below the title */
+  gap: 12px;
+}
+.page-header h1 { font-size: 1.8rem; }
+
+/* search box */
+.search-box input {
+  width: 260px;
+  max-width: 100%;                 /* never wider than its container */
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--text-dark);         /* dark text on the white box */
+  font-size: 0.9rem;
+}
+/* ===== EVENT LIST: 2 columns on a computer ===== */
+.event-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ===== ONE EVENT CARD (navy, same style as the Dashboard cards) ===== */
+.event-card {
+  display: flex;
+  align-items: center;             /* date box and text are centered vertically */
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--navy);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--white);
+  transition: transform 0.2s;
+}
+.event-card:hover { transform: translateY(-3px); }
+
+/* the blue date box keeps its size even when the text is long */
+.event-card .event-date { flex-shrink: 0; }
+
+/* text part: long words wrap instead of pushing the page wider */
+.event-card .event-info {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.event-card .event-info strong { font-size: 0.95rem; }
+
+/* ===== PAST EVENTS: gray date box plus a "Past event" label ===== */
+.event-card.past .event-date { background: #64748b; }
+
+.event-info .past-tag {
+  align-self: flex-start;          /* label stays small instead of stretching */
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--white);
+  font-size: 0.7rem;
+}
+
+/* "No events found." message */
+.no-events {
+  padding: 20px;
+  text-align: center;
+}
+/* ===== READABLE TEXT INSIDE THE CARDS ===== */
+
+/* title: a bit bigger, with a small gap under it */
+.event-card .event-info strong {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+/* place and time: gold and bold, so it is easy to scan */
+.event-card .event-meta {
+  color: var(--gold);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* description: light color, a little larger, with more space between lines */
+.event-card .event-description {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+/* ===== CARD IS NOW A <button>: undo the browser's default button look ===== */
+.event-card {
+  width: 100%;          /* fills its grid column, like the old article did */
+  font: inherit;        /* buttons ignore the page font unless we ask */
+  text-align: left;     /* buttons center their text by default */
+  cursor: pointer;      /* hand cursor, so people know it is clickable */
+}
+/* ===== EVENT MODAL (the pop-up) ===== */
+.event-modal {
+  margin: auto;                          /* centers the box (our reset removed the default centering) */
+  width: min(480px, calc(100% - 32px));  /* 480px on a computer, never wider than the phone screen */
+  max-height: 85vh;                      /* never taller than 85% of the screen */
+  overflow-y: auto;                      /* scrolls inside the box if the text is long */
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius);
+  background: var(--navy);               /* same navy as the cards */
+  color: var(--white);                   /* dialogs use dark text by default, so we set white */
+}
+
+/* the dark layer behind the box (rgba is written out, because ::backdrop cannot use our variables) */
+.event-modal::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+/* title */
+.event-modal h2 {
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+  overflow-wrap: anywhere;               /* long words wrap instead of overflowing */
+}
+
+/* Date / Time / Place: label on the left, value on the right */
+.modal-details {
+  display: grid;
+  grid-template-columns: auto 1fr;       /* the label column fits its text, the value takes the rest */
+  gap: 8px 14px;                         /* row gap, column gap */
+  margin-bottom: 16px;
+}
+.modal-details dt { color: var(--gold); font-weight: bold; }
+.modal-details dd { overflow-wrap: anywhere; }
+
+/* full description */
+.modal-description {
+  margin-bottom: 20px;
+  color: #e2e8f0;                        /* light gray-blue, easy to read on navy */
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Close button is a <button>: it needs its own cursor and no border */
+.event-modal .btn { border: none; cursor: pointer; }
+
+/* ===== CARD DESCRIPTION: only 2 lines, the full text is in the modal ===== */
+.event-card .event-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;                 /* show at most 2 lines, then "..." */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ===== PHONE LAYOUT (keep this at the bottom of the file) ===== */
+@media (max-width: 700px) {
+  .event-list { grid-template-columns: 1fr; }   /* 1 column instead of 2 */
+  .search-box,
+  .search-box input { width: 100%; }            /* search box uses the full width */
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | CampusConnect</title>
+  <!-- ../ means "go up one folder" to the root. Shared styles first, then this page's styles -->
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../events.css">
+</head>
+<body>
+
+  <!-- TOP BAR: same as the Dashboard, but the logo path starts with ../ -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <img src="../assets/nbsc-logo.png" alt="NBSC logo" class="logo">
+      <div class="brand">
+        <strong>CampusConnect</strong>
+        <small>NBSC Student Portal</small>
+      </div>
+    </div>
+  </header>
+    <!-- SIDE MENU: hidden until the burger button is clicked -->
+<nav id="sideMenu" class="side-menu" aria-label="Main navigation">
+  <ul>
+    <!-- aria-current="page" marks the page you are on -->
+    <li><a href="../index.html" aria-current="page">Dashboard</a></li>
+    <li><a href="../app.html">Homepage</a></li>
+    <li><a href="announcements.html">Announcements</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="directory.html">Directory</a></li>
+    <li><a href="services.html">Services</a></li>
+  </ul>
+</nav>
+  <!-- DARK LAYER behind the menu -->
+  <div id="menuOverlay" class="menu-overlay"></div>
+
+ <!-- MAIN CONTENT -->
+<main class="dashboard">
+
+  <!-- Top row: page title on the left, search box on the right -->
+  <div class="page-header">
+    <h1>Events</h1>
+    <div class="search-box">
+      <!-- The label is hidden visually (class sr-only), but screen readers still read it -->
+      <label for="eventSearch" class="sr-only">Search events</label>
+      <input type="search" id="eventSearch" placeholder="Search events...">
+    </div>
+  </div>
+
+  <!-- Event cards will be added here by events.js (Step 3) -->
+  <section id="eventList" class="event-list" aria-label="Event list"></section>
+
+  <!-- events.js will show this message when there is nothing to display -->
+  <p id="noEvents" class="no-events" role="status" hidden>No events found.</p>
+
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Northern Bukidnon State College · CampusConnect</p>
+</footer>
+
+
+<!-- 📅 EVENT DETAILS MODAL -->
+<dialog id="eventModal" class="event-modal" aria-labelledby="modalTitle">
+
+    <h2 id="modalTitle"></h2>
+
+    <dl class="modal-details">
+
+        <dt>Organizer</dt>
+        <dd id="modalOrganizer"></dd>
+
+        <dt>Start Date</dt>
+        <dd id="modalStartDate"></dd>
+
+        <dt>End Date</dt>
+        <dd id="modalEndDate"></dd>
+
+        <dt>Start Time</dt>
+        <dd id="modalStartTime"></dd>
+
+        <dt>End Time</dt>
+        <dd id="modalEndTime"></dd>
+
+        <dt>Location</dt>
+        <dd id="modalPlace"></dd>
+
+        <dt>Posted</dt>
+        <dd id="modalPostedAt"></dd>
+
+    </dl>
+
+    <p id="modalDescription" class="modal-description"></p>
+
+    <button type="button" id="modalClose" class="btn btn-gold">
+        Close
+    </button>
+
+</dialog>
+
+
+  <!-- Menu code first, then this page's own code. Both are in the root, so ../ -->
+ <script src="../menu.js"></script>
+<script src="../data.js"></script>
+<script src="../demo-data.js"></script>
+<script src="../events.js"></script>
+</body>
+</html>
