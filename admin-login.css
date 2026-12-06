@@ -1,0 +1,147 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #F4F7FA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* LOGIN CONTAINER */
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-card {
+    background: #FFFFFF;
+    padding: 40px 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* LOGIN HEADER */
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* SCHOOL LOGO */
+
+.school-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.school-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.login-header h1 {
+    color: #173B5D;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    color: #64798B;
+    font-size: 14px;
+}
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #173B5D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #D8E3EC;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #2586C5;
+    box-shadow: 0 0 0 3px rgba(37, 134, 197, 0.12);
+}
+
+/* LOGIN BUTTON */
+
+#loginButton {
+    width: 100%;
+    padding: 13px;
+    background: #2586C5;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#loginButton:hover {
+    background: #1B6FA8;
+}
+
+/* LOGIN MESSAGE */
+
+#loginMessage {
+    font-size: 13px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* BACK LINK */
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #2586C5;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .login-header h1 {
+        font-size: 22px;
+    }
+}

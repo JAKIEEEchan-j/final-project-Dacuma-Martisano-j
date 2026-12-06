@@ -1,0 +1,177 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="../admin.css">
+</head>
+<body>
+
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <h2>CampusConnect</h2>
+        <div class="admin-profile">
+            <span>Administrator</span>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Admin Panel</h3>
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link active" data-section="dashboard">Dashboard</a>
+            <a href="#" class="nav-link" data-section="announcements">Post Announcements</a>
+            <a href="#" class="nav-link" data-section="events">Post Events</a>
+            <a href="#" class="nav-link" data-section="manage">Manage Posts</a>
+        </nav>
+
+        <button class="logout-btn" id="logoutBtn">Logout</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+
+       <!-- 📊 DASHBOARD -->
+<section id="dashboard" class="admin-section active">
+    <h1>Dashboard</h1>
+    <p>Welcome to the CampusConnect Admin Panel.</p>
+
+    <div class="stats-container">
+
+        <!-- 📢 ACTIVE ANNOUNCEMENTS -->
+        <div class="stat-card">
+            <div class="stat-icon">📢</div>
+            <h3>Active Announcements</h3>
+            <p id="announcementCount">0</p>
+        </div>
+
+        <!-- 📅 EVENTS THIS MONTH -->
+        <div class="stat-card">
+            <div class="stat-icon">📅</div>
+            <h3>Events This Month</h3>
+            <p id="eventCount">0</p>
+        </div>
+
+        <!-- 🏛️ OFFICES LISTED -->
+        <div class="stat-card">
+            <div class="stat-icon">🏛️</div>
+            <h3>Offices Listed</h3>
+            <p id="officesListedCount">0</p>
+        </div>
+
+        <!-- 🤝 STUDENT SERVICES -->
+        <div class="stat-card">
+            <div class="stat-icon">🤝</div>
+            <h3>Student Services</h3>
+            <p id="servicesCount">0</p>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Post Announcements -->
+        <section id="announcements" class="admin-section">
+            <h1>Post Announcements</h1>
+            <p>Create and publish campus announcements.</p>
+
+            <form id="announcementForm">
+                <label for="announcementTitle">Title</label>
+                <input type="text" id="announcementTitle" required>
+
+                <label for="announcementOffice">Office / Organizer</label>
+                <input type="text" id="announcementOffice" required>
+
+                <label for="announcementCategory">Category</label>
+                <select id="announcementCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Advisory">Advisory</option>
+                    <option value="Activities">Activities</option>
+                    <option value="Emergency">Emergency</option>
+                    <option value="Others">Others</option>
+                </select>
+
+                <label for="announcementDate">Date</label>
+                <input type="date" id="announcementDate" required>
+
+                <label for="announcementDescription">Description</label>
+                <textarea id="announcementDescription" rows="5" required></textarea>
+
+                <button type="submit">Publish Announcement</button>
+            </form>
+        </section>
+
+      
+<!-- 📅 POST EVENTS -->
+<section id="events" class="admin-section">
+    <h1>Post Events</h1>
+    <p>Create and publish upcoming campus events.</p>
+
+    <form id="eventForm">
+
+        <label for="eventTitle">Event Title</label>
+        <input type="text" id="eventTitle" required>
+
+        <label for="eventOrganizer">Organizer</label>
+        <input type="text" id="eventOrganizer" required>
+
+        <!-- 📆 Event Date -->
+        <h3>Event Schedule</h3>
+
+        <div class="form-row">
+            <div>
+                <label for="eventStartDate">Start Date</label>
+                <input type="date" id="eventStartDate" required>
+            </div>
+
+            <div>
+                <label for="eventEndDate">End Date</label>
+                <input type="date" id="eventEndDate" required>
+            </div>
+        </div>
+
+        <!-- 🕒 Event Time -->
+        <div class="form-row">
+            <div>
+                <label for="eventStartTime">Start Time</label>
+                <input type="time" id="eventStartTime" required>
+            </div>
+
+            <div>
+                <label for="eventEndTime">End Time</label>
+                <input type="time" id="eventEndTime" required>
+            </div>
+        </div>
+
+        <label for="eventLocation">Location</label>
+        <input type="text" id="eventLocation" required>
+
+        <label for="eventDescription">Description</label>
+        <textarea id="eventDescription" rows="5" required></textarea>
+
+        <button type="submit">Publish Event</button>
+
+    </form>
+</section>
+
+        <!-- Manage Posts -->
+        <section id="manage" class="admin-section">
+            <h1>Manage Posts</h1>
+            <p>View and manage published announcements and events.</p>
+
+            <div id="managePostsList"></div>
+        </section>
+
+    </main>
+
+    <script src="../admin.js"></script>
+</body>
+</html>
+```

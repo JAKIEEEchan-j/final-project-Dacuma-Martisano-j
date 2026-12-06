@@ -1,0 +1,449 @@
+
+/* ========================================
+   🎨 NBSC ADMIN PANEL - COLOR PALETTE
+======================================== */
+
+:root {
+    --nbsc-blue: #002858;
+    --nbsc-blue-light: #164B80;
+    --nbsc-gold: #D8AB28;
+    --nbsc-white: #FFFFFF;
+
+    --background: #F4F6F9;
+    --card: #FFFFFF;
+    --text: #263445;
+    --muted: #748196;
+    --border: #E1E6ED;
+
+    --danger: #C0392B;
+    --danger-bg: #FCEAEA;
+}
+
+/* ========================================
+   🌐 GENERAL STYLES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* ========================================
+   🔷 ADMIN HEADER
+======================================== */
+
+.admin-header {
+    height: 65px;
+    background: var(--nbsc-blue);
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    gap: 18px;
+    border-bottom: 3px solid var(--nbsc-gold);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.admin-header h2 {
+    color: var(--nbsc-white);
+    font-size: 21px;
+}
+
+.menu-toggle {
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+    color: var(--nbsc-white);
+}
+
+.admin-profile {
+    margin-left: auto;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--nbsc-white);
+}
+
+/* ========================================
+   📌 SIDEBAR NAVIGATION
+======================================== */
+
+.sidebar {
+    position: fixed;
+    top: 65px;
+    left: 0;
+    width: 250px;
+    height: calc(100vh - 65px);
+    background: var(--nbsc-blue);
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    z-index: 999;
+}
+
+.sidebar-header {
+    padding: 0 12px 25px;
+}
+
+.sidebar-header h3 {
+    color: var(--nbsc-gold);
+    font-size: 16px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #E1E8F0;
+    padding: 13px 14px;
+    border-radius: 8px;
+    border-left: 3px solid transparent;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: rgba(216, 171, 40, 0.16);
+    color: var(--nbsc-gold);
+    border-left-color: var(--nbsc-gold);
+    font-weight: 600;
+}
+
+/* Logout Button */
+
+.logout-btn {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--nbsc-white);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ========================================
+   📄 MAIN CONTENT
+======================================== */
+
+.admin-main {
+    margin-left: 250px;
+    padding: 100px 30px 35px;
+    transition: margin-left 0.3s ease;
+}
+
+.admin-section {
+    display: none;
+}
+
+.admin-section.active {
+    display: block;
+}
+
+.admin-section h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: var(--nbsc-blue);
+}
+
+.admin-section > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* ========================================
+   📊 DASHBOARD STATISTICS
+======================================== */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: var(--card);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--nbsc-gold);
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 40, 88, 0.08);
+}
+
+.stat-card h3 {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    color: var(--nbsc-blue);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* ========================================
+   📝 ANNOUNCEMENT & EVENT FORMS
+======================================== */
+
+.admin-section form {
+    background: var(--card);
+    max-width: 750px;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-section form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 8px;
+}
+
+.admin-section form input,
+.admin-section form select,
+.admin-section form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--white, #FFFFFF);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.admin-section form input:focus,
+.admin-section form select:focus,
+.admin-section form textarea:focus {
+    border-color: var(--nbsc-blue);
+    box-shadow: 0 0 0 3px rgba(0, 40, 88, 0.1);
+}
+
+.admin-section form textarea {
+    resize: vertical;
+}
+
+/* Publish Button */
+
+.admin-section form button {
+    margin-top: 15px;
+    padding: 13px;
+    border: 1px solid var(--nbsc-blue);
+    border-radius: 7px;
+    background: var(--nbsc-blue);
+    color: var(--nbsc-white);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0
+}
+
+/* ==========================================
+   🟦 MANAGE POSTS SECTION
+========================================== */
+
+#manage {
+    animation: fadeIn 0.3s ease;
+}
+
+#manage > h1 {
+    color: #002858;
+    margin-bottom: 8px;
+}
+
+#manage > p {
+    color: #687789;
+    margin-bottom: 25px;
+}
+
+/* 📦 POSTS CONTAINER */
+
+#managePostsList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* 📝 POST CARD */
+
+.manage-post-card {
+    background: #FFFFFF;
+    border: 1px solid #E1E6ED;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 12px rgba(0, 40, 88, 0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.manage-post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 40, 88, 0.12);
+    border-color: #D8AB28;
+}
+
+/* 🏷️ POST TYPE BADGE */
+
+.manage-post-card > span {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #FFF4D5;
+    color: #8A6500;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 📌 POST TITLE */
+
+.manage-post-card h3 {
+    color: #002858;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* 📄 POST DETAILS */
+
+.manage-post-card p {
+    color: #657386;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* 🗑️ DELETE BUTTON */
+
+.delete-post-btn {
+    align-self: flex-end;
+    margin-top: 8px;
+    padding: 9px 17px;
+    border: none;
+    border-radius: 7px;
+    background: #FDECEC;
+    color: #C0392B;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.delete-post-btn:hover {
+    background: #C0392B;
+    color: #FFFFFF;
+}
+
+/* 📭 EMPTY STATE */
+
+#managePostsList > p {
+    grid-column: 1 / -1;
+    padding: 40px 20px;
+    text-align: center;
+    background: #FFFFFF;
+    color: #687789;
+    border: 1px dashed #C9D3DF;
+    border-radius: 12px;
+}
+
+/* ✨ ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 📱 RESPONSIVE */
+
+@media (max-width: 900px) {
+    #managePostsList {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .manage-post-card {
+        padding: 17px;
+    }
+
+    .manage-post-card h3 {
+        font-size: 16px;
+    }
+}
+
+/* 📅 Event Form Date & Time Layout */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-row > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
