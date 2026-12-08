@@ -344,9 +344,9 @@ body {
         transform: translateX(-100%);
     }
 
-    .side-menu.show {
-        transform: translateX(0);
-    }
+   .side-menu.open {
+    transform: translateX(0);
+}
 
     .menu-overlay.show {
         display: block;

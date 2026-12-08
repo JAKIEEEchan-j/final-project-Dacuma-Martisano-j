@@ -12,7 +12,9 @@
 
     <!-- Admin Header -->
     <header class="admin-header">
-        <button class="menu-toggle" id="menuToggle">☰</button>
+       <button class="menu-toggle" id="menuToggle"
+        type="button" aria-label="Open navigation menu"
+        aria-expanded="false">☰</button>
         <h2>CampusConnect</h2>
         <div class="admin-profile">
             <span>Administrator</span>
@@ -34,6 +36,9 @@
 
         <button class="logout-btn" id="logoutBtn">Logout</button>
     </aside>
+
+    <!-- Mobile Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
 
     <!-- Main Content -->
     <main class="admin-main">

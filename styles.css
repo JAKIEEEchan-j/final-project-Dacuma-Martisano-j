@@ -384,3 +384,62 @@ button:focus-visible {
   font-size: 0.75rem;
   opacity: 0.8;
 }
+
+/* ========================================
+   📱 STUDENT DASHBOARD MOBILE FIX
+   Desktop layout remains unchanged
+======================================== */
+
+@media (max-width: 700px) {
+
+    /* Stack Quick Access and Next Event */
+    .bottom-row {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+    }
+
+    /* Prevent cards from overflowing */
+    .quick-access,
+    .next-event {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Keep quick links inside the card */
+    .quick-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .quick-link {
+        min-width: 0;
+        padding: 14px 5px;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    /* Fix long event titles and locations */
+    .event-item {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .event-date {
+        flex-shrink: 0;
+    }
+
+    .event-info {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .event-info strong,
+    .event-info span {
+        overflow-wrap: anywhere;
+        word-break: normal;
+        line-height: 1.5;
+    }
+
+    .footer p {
+        line-height: 1.6;
+    }
+}

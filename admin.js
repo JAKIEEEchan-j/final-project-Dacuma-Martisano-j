@@ -38,10 +38,47 @@ const eventForm = document.getElementById("eventForm");
 
 const managePostsList = document.getElementById("managePostsList");
 
-// Toggle sidebar
+
+// 🍔 MOBILE SIDEBAR MENU
+const sidebarOverlay = document.getElementById("sidebarOverlay");
+
+function openSidebar() {
+    sidebar.classList.add("show");
+    sidebarOverlay.classList.add("show");
+    menuToggle.setAttribute("aria-expanded", "true");
+}
+
+function closeSidebar() {
+    sidebar.classList.remove("show");
+    sidebarOverlay.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+}
+
 menuToggle.addEventListener("click", () => {
-    sidebar.classList.toggle("show");
+    if (sidebar.classList.contains("show")) {
+        closeSidebar();
+    } else {
+        openSidebar();
+    }
 });
+
+// Close menu when clicking outside
+sidebarOverlay.addEventListener("click", closeSidebar);
+
+// Close menu after selecting a page
+navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+        closeSidebar();
+    });
+});
+
+// Close menu using Escape key
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeSidebar();
+    }
+});
+
 
 // Navigate sections
 navLinks.forEach(link => {

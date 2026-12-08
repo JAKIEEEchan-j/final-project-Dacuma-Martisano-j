@@ -447,3 +447,209 @@ body {
     }
 }
 
+
+/* ========================================
+   📱 RESPONSIVE ADMIN PANEL
+======================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #managePostsList {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Header */
+    .admin-header {
+        height: 65px;
+        padding: 0 16px;
+        gap: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+        font-size: 26px;
+        padding: 5px;
+        flex-shrink: 0;
+    }
+
+    .admin-header h2 {
+        font-size: 19px;
+        white-space: nowrap;
+    }
+
+    .admin-profile {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        top: 65px;
+        left: 0;
+        width: min(280px, 85vw);
+        height: calc(100dvh - 65px);
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.3s ease, visibility 0.3s ease;
+        z-index: 1001;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    /* Sidebar background overlay */
+    .sidebar-overlay {
+        position: fixed;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        height: calc(100dvh - 65px);
+        background: rgba(0, 0, 0, 0.45);
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.3s ease;
+        z-index: 1000;
+    }
+
+    .sidebar-overlay.show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Main Content */
+    .admin-main {
+        margin-left: 0;
+        width: 100%;
+        padding: 95px 16px 30px;
+    }
+
+    .admin-section h1 {
+        font-size: 23px;
+    }
+
+    .admin-section > p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* Statistics */
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+        min-width: 0;
+    }
+
+    .stat-card h3 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .stat-card p {
+        font-size: 26px;
+    }
+
+    /* Announcement and Event Forms */
+    .admin-section form {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px 16px;
+        gap: 9px;
+    }
+
+    .admin-section form input,
+    .admin-section form select,
+    .admin-section form textarea {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    /* Event Date and Time */
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    /* Manage Posts */
+    #managePostsList {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .manage-post-card {
+        width: 100%;
+        min-width: 0;
+        padding: 18px;
+    }
+}
+
+/* Very Small Phones */
+@media (max-width: 380px) {
+
+    .admin-header {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .admin-header h2 {
+        font-size: 16px;
+    }
+
+    .admin-profile {
+        font-size: 11px;
+    }
+
+    .admin-main {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   📱 MOBILE SIDEBAR LOGOUT FIX
+======================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        overflow-y: auto;
+        padding-bottom: 20px;
+    }
+
+    .sidebar nav {
+        flex-shrink: 0;
+    }
+
+    .logout-btn {
+        display: block;
+        width: 100%;
+        flex-shrink: 0;
+        margin-top: auto;
+        min-height: 46px;
+        position: relative;
+        z-index: 2;
+    }
+}
+
