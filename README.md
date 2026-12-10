@@ -1,6 +1,7 @@
 # [App Name]
 <!-- About your app: what does your app do? Example: "Today's carinderia menu and orders, without paper." -->
 
+
 ## Problem
 <!-- 1–2 sentences in bulleted form. Keep it direct. What everyday problem does your app solve? Who has this problem, and where?
 Example: Carinderia owners in Manolo Fortich write orders on paper and lose track during lunch rush. -->
@@ -25,7 +26,9 @@ Example: Customers view today's menu; the owner adds and tracks orders. -->
 
 ## Team
 <!-- Name – role. Example: Juan Dela Cruz – Developer -->
-- 
+- Joey Andy kyle S. Dacuma - Developer
+- John Vincent M. Martisano - Developer
 
 ## Live Link
 <!-- Add your GitHub Pages link once deployed. -->
+-
