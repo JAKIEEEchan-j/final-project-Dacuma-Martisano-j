@@ -2,6 +2,7 @@
 <!-- About your app: what does your app do? Example: "Today's carinderia menu and orders, without paper." -->
 CampusConnect is a web-based portal for Northern Bukidnon State College (NBSC). It gives students, teaching and non-teaching personnel one place to find school announcements, events, and office contacts.
 
+
 ## Problem
 <!-- 1–2 sentences in bulleted form. Keep it direct. What everyday problem does your app solve? Who has this problem, and where?
 Example: Carinderia owners in Manolo Fortich write orders on paper and lose track during lunch rush. -->

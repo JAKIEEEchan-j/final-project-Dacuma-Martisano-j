@@ -19,18 +19,21 @@ Example:
 AC - Acceptance Criteria
 -->
 
-### Feature: 
-US1:
-- AC1.1: 
-- AC1.2: 
+### Feature: View Lastest Announments
+US1: As a student, i want to see the newest announments on the home page with a litle, date, and short description.so that not miss class suspinsion, enrollment dates deadline. 
+- AC1.1: The home page show the 5 newest announments. with the most recent data first
+- AC1.2: Each announments shows a litle, a date and a short description \
+- AC1.3: When i click an announments. i can read its full details.
 
-### Feature: 
-US2:
-- AC2.1: 
-- AC2.2: 
+### Feature: Post Announments
+US2: As a teaching personnel member, I want to post an announments for my department or class so that my Student get updates in one place and not in separate group chats.
+- AC2.1: The "Post announments" form is shown only when i am logged is as teaching personnel, and it has field for litle, description, and target (department or class).
+- AC2.2: If the litle or description is empty, the form shows an error message and done not save.
+- AC2.3: After i submit a valid form, the new announments appears at the top of the home page and the older announments stay. 
 
-### Feature: 
-US3:
-- AC3.1: 
-- AC3.2: 
+### Feature: Search Office Contract
+US3: As a non-teaching personnel member, i want to search for an office by name and see its contact number, email, and office hours so that i can reach the light person without visiting the office.
+- AC3.1: The search box find office by full or parial name, in uppercase or lowercase
+- AC3.2: Each result shows the office name, contact number, email, and office hours 
+- AC3.3: If no office matches, the page shows a No office found message 
 
