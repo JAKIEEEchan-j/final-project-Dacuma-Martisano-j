@@ -35,6 +35,7 @@ The NBSC community views the latest campus announcements and accesses important 
 ## Team
 <!-- Name – role. Example: Juan Dela Cruz – Developer -->
 • Joey Andy Kyle S.Dacuma-Developer
+
 • John Vincent M. Martisano-Designer
 
 ## Live Link
