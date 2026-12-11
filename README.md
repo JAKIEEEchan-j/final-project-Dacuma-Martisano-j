@@ -7,12 +7,14 @@ CampusConnect is a web-based portal for Northern Bukidnon State College (NBSC). 
 <!-- 1–2 sentences in bulleted form. Keep it direct. What everyday problem does your app solve? Who has this problem, and where?
 Example: Carinderia owners in Manolo Fortich write orders on paper and lose track during lunch rush. -->
 • School announcements and events are posted on different platform and webpages, so users have to  check several pages to get full picture.
+
 • Students and personnel cannot quickly find office contacts, office hour, or services, so they waste time going from office to office.
 
 ## Target Users
 <!-- List 1–2 types of people who will use your app. Be specific.
 Example: Carinderia owners; customers ordering for pickup -->
 • Students who wants to access the latest announcements, office contacts and important campus information.
+
 • Teaching and non-teaching personnel post announcements, office contacts and important school information to support campus communication.
 
 ## Solution
