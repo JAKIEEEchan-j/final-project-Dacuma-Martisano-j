@@ -1,4 +1,4 @@
-# [CampusConnect]
+# CampusConnect
 <!-- About your app: what does your app do? Example: "Today's carinderia menu and orders, without paper." -->
 CampusConnect is a web-based portal for Northern Bukidnon State College (NBSC). It gives students, teaching and non-teaching personnel one place to find school announcements, events, and office contacts.
 
