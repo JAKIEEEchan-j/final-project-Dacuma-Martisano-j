@@ -17,24 +17,24 @@ US1: As a customer, I want to see today's menu with prices so that I can decide 
 US - User Story
 -->
 
-### Feature: 
-US1:
+### Feature: View Latest Announcements
+US1: As a student of NBSC, i want to view the latest announcements so that i can stay updated on important school information.
 
-US2:
+US2: As a teaching personnel of NBSC i want to view the latest announcements so that i can stay informed about school updates and activities.
 
-US3:
+US3: As a non-teaching personnel of NBSC, i want to view latest announcements so that i can keep track of impotant college information.
 
-### Feature: 
-US1:
+### Feature: Post Announcements
+US1: As a teaching personnel of NBSC, i want to create an announcement so that i can share important information with the NBSC community.
 
-US2:
+US2: As a non- teaching personnel of NBSC, i want to provide announcement details so that students and other personnel can understand the information being shared.
 
-US3:
+US3: As a teaching or non-teaching personnel of NBSC, i want to publish an announcements so that it becomes available for students and personnel to view.
 
-### Feature:
-US1:
+### Feature: Search Office Contacts
+US1: As a student of NBSC i want to search for an office contacts so that i can easily find where to ask for assistance.
 
-US2:
+US2: As a teaching personnel of NBSC, i want to search for an office contact so that i can quickly communicate with the appropriate office.
 
-US3:
+US3: As a non-teaching personnel of NBSC, i want to search for an office contact so that i can easily locate the contact information of other college offices.
 
